@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Silent Communicator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>AI-Powered Silent Communicator</h1>
+
+<form method="POST">
+    <textarea name="announcement" placeholder="Enter announcement here"></textarea>
+    <br>
+    <button type="submit">Send</button>
+   
+    <button type="submit" name="voice">🎤 Speak</button>
+
+
+<h2>{{ msg }}</h2>
+
+</form>
+
+<div class="display">
+    <h2>Silent Display</h2>
+    <p>{{ msg }}</p>
+</div>
+
+</body>
+</html>
